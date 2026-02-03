@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <nav id="menu-bar">
+        <ul>
+            <li><a href="index.html" class="menu-btn">« หน้าหลัก</a></li>
+            <li><a href="ผลงาน.html" class="menu-btn active">ผลงาน »</a></li>
+        </ul>
+    </nav>
+    <meta charset="UTF-8">
+    <img src="https://scontent.fnak3-1.fna.fbcdn.net/v/t39.30808-6/480844708_1337297374261704_8641126277774034667_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeHWxyYp0b7FxN3jbgogp79Qvwz1iTOvWJ2_DPWJM69YnZKlMEH3f01HrT02Ms5b1g6t5JmNH3i62IzngRRBTQZC&_nc_ohc=WmUjBF5k-tIQ7kNvwESS2AG&_nc_oc=Adl5TouLzNenthMdyn5xnpyHoON9nQr14HV_lSB2vFrhLsfN5Gs3Y6L6FAA7I0oxLhlgr0HqLFNZcjhPDXQzXNhe&_nc_zt=23&_nc_ht=scontent.fnak3-1.fna&_nc_gid=egYrE2zkJzN9bHzrMBM09A&oh=00_AftwtkG_BB9eU049t2YteYOQnOpyxPzcF94MUzCUT3Qk5g&oe=69866528"
+     alt="รูปประจำตัว นางสาวณัฐชยา กริดเกล้า" 
+     class="profile-pic">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ผลงานและกิจกรรม ♡</title>
+    <link href="https://fonts.googleapis.com/css2?family=Itim&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; }
+        section {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: floatUp 1.2s ease-out forwards;
+    animation-delay: 0.3s; /* ช้าลงนิดให้ไม่กระตุก */
+}
+.profile-container {
+    text-align: center;
+    margin: 0 auto 25px auto;       /* เพิ่ม margin ด้านล่างเยอะขึ้นหน่อยให้ห่างจากข้อความ */
+    padding: 0;                     /* ลบ padding ถ้ามี */
+    width: 100%;                    /* ให้ container กว้างเต็ม เพื่อกลางจริง ๆ */
+}
+
+.profile-pic {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 8px solid #ffffff;
+    box-shadow: 0 10px 25px rgba(255, 182, 193, 0.5);
+    transition: transform 0.3s ease;
+    display: block;                 /* สำคัญมาก! ทำให้ margin auto ทำงานได้ */
+    margin: 0 auto;                 /* กลางแน่นอนแม้ไม่มี text-align */
+}
+
+.profile-pic:hover {
+    transform: scale(1.08);
+}
+@keyframes floatUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* Glow + Pulse สำหรับหัวข้อใหญ่ */
+header h1, section h2 {
+    animation: glowPulse 3s ease-in-out infinite alternate;
+}
+
+@keyframes glowPulse {
+    0% {
+        text-shadow: 0 0 10px rgba(255, 182, 193, 0.6),
+                     0 0 20px rgba(255, 182, 193, 0.4);
+        transform: scale(1);
+    }
+    100% {
+        text-shadow: 0 0 25px rgba(255, 105, 180, 0.9),
+                     0 0 40px rgba(255, 105, 180, 0.6);
+        transform: scale(1.03);
+    }
+}
+        body {
+            font-family: "Itim", sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #fdfbfb 0%, #f5f0f8 100%);
+            color: #5a7d7c;
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        header {
+            background: linear-gradient(45deg, #ffb6c1 0%, #ffd1dc 100%);
+            color: #6b5b7c;
+            text-align: center;
+            padding: 80px 20px 60px;
+            box-shadow: 0 10px 30px rgba(255, 182, 193, 0.3);
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+            text-shadow: 0 3px 10px rgba(255, 182, 193, 0.4);
+        }
+
+        header p {
+            font-size: 1.3em;
+            margin: 15px 0 0;
+            opacity: 0.9;
+        }
+
+        section {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 40px 30px;
+            background: rgba(255, 255, 255, 0.85);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(199, 206, 234, 0.25);
+            backdrop-filter: blur(10px);
+        }
+
+        section h2 {
+            color: #8f7a9c;
+            font-size: 2.2em;
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        section h2::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, #ffb6c1, #c7ceea);
+            margin: 15px auto;
+            border-radius: 2px;
+        }
+
+        .link-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .link-item {
+            padding: 20px 25px;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #fffdfc 0%, #f5f0f8 100%);
+            border-radius: 16px;
+            border: 2px solid #e8d5e5;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 15px rgba(232, 213, 229, 0.2);
+        }
+
+        .link-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(255, 154, 162, 0.25);
+            border-color: #ff9aa2;
+        }
+
+        .link-item a {
+            font-size: 1.25em;
+            font-weight: bold;
+            color: #84a9ac;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            transition: color 0.3s ease;
+        }
+
+        .link-item a:hover {
+            color: #ff9aa2;
+        }
+
+        .external-icon {
+            margin-left: 10px;
+            font-size: 1.1em;
+        }
+
+        .link-item span {
+            display: block;
+            margin-top: 10px;
+            color: #5d83ac;
+            font-size: 1.05em;
+        }
+
+        /* ปุ่มเมนูด้านล่าง */
+        nav#menu-bar {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(255, 255, 255, 0.9);
+            padding: 12px 30px;
+            border-radius: 50px;
+            box-shadow: 0 10px 30px rgba(199, 206, 234, 0.4);
+            backdrop-filter: blur(10px);
+            z-index: 100;
+        }
+
+        nav#menu-bar ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            gap: 30px;
+        }
+
+        nav#menu-bar a {
+            font-size: 2em;
+            color: #6276c9;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        nav#menu-bar a:hover {
+            color: #ff9aa2;
+            transform: scale(1.2);
+        }
+
+        nav#menu-bar a.active {
+            color: #ffb6c1;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px 60px;
+            color: #9a8caa;
+            font-size: 1.1em;
+        }
+
+        @media (max-width: 600px) {
+            header h1 { font-size: 2.5em; }
+            section { margin: 30px 15px; padding: 25px 20px; }
+            .link-item a { font-size: 1.15em; flex-direction: column; align-items: flex-start; }
+            .external-icon { margin-left: 0; margin-top: 5px; }
+            nav#menu-bar { padding: 10px 20px; }
+            nav#menu-bar ul { gap: 20px; }
+        }
+        /* รูปผลงาน/เกียรติบัตร */
+.portfolio-img {
+    display: block;
+    width: 100%;
+    max-width: 600px;          /* ขนาดสูงสุดไม่ให้ใหญ่เกิน */
+    margin: 20px auto 10px;    /* กลาง + ห่างด้านบนล่าง */
+    border-radius: 16px;
+    border: 5px solid #ffebee; /* ขอบสีชมพูอ่อนน่ารัก */
+    box-shadow: 0 8px 20px rgba(255, 182, 193, 0.4);
+    transition: transform 0.4s ease;
+}
+
+.portfolio-img:hover {
+    transform: scale(1.05);    /* ซูมเบา ๆ ตอน hover */
+}
+    </style>
+</head>
+<body>
+
+    <!-- ผลงาน ภายใน -->
+<section id="portfolio">
+    <h2>ผลงาน ภายใน ♡</h2>
+    <ul class="link-list">
+        <li class="link-item">
+            <h3>ดำเนินโครงการการแข่งขันกีฬาสีภายในต้านภัยยาเสพติด</h3>
+            <span>— พัฒนากิจการนักเรียน นักศึกษา ดำเนินโครงการการแข่งขันกีฬาสีภายในต้านภัยยาเสพติด "ดอกจานเกมส์"</span>
+            <img src="https://scontent.fnak3-1.fna.fbcdn.net/v/t39.30808-6/625561911_122120307135111455_1138258630448889170_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=127cfc&_nc_ohc=RiqusY9BkIIQ7kNvwFcBLGp&_nc_oc=Adk7mVuOdEkmC3vCQ2sm31LLi0kd5GV6rMKFbMS0mvW2zCLMhrCkERjzJDuaWNHaVWGvnUMBTgr3GtM9rBLpU0hf&_nc_zt=23&_nc_ht=scontent.fnak3-1.fna&_nc_gid=Kne3f1ZGQTUvFOHmx1RPtQ&oh=00_AfsVwRq5lXSbSHBBbre55xbwG3LKdpWR2erRLaPQBlK_DQ&oe=69867FC8"
+                 alt="โครงการดอกจานเกมส์" class="portfolio-img">
+        </li>
+
+        <li class="link-item">
+            <h3>เข้ารับการตรวจประเมินคุณภาพสถานศึกษาอาชีวศึกษาวิธีพุทธชั้นนำ</h3>
+            <span>— เพื่อตรวจประเมินและรับรองคุณภาพของสถานศึกษาอาชีวศึกษาที่ได้นำหลักธรรมทางพระพุทธศาสนามาเป็นกรอบ...</span>
+            <img src="https://scontent.fnak3-1.fna.fbcdn.net/v/t39.30808-6/625896974_122120307195111455_1125002458136686562_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=127cfc&_nc_ohc=3lKCAxvl7roQ7kNvwHXU8B-&_nc_oc=AdnYV7d0MEMenxaUw97_z93Q-hEh0dNMd_As87-FuQEpiW14DhGOVMfc_xi17GneYfwdsapGOfxrtfyof1hQq5Kx&_nc_zt=23&_nc_ht=scontent.fnak3-1.fna&_nc_gid=GEmTTukm-PsV0TxITwCBcw&oh=00_AfuSmzeVRW4_jY5tQFUITwypRKGFr5bmJrmZTC7y2Bmk6w&oe=6986776F"
+                 alt="ประเมินคุณภาพสถานศึกษา" class="portfolio-img">
+        </li>
+
+        <li class="link-item">
+            <h3>โครงการสถานศึกษาวิถีพุทธ</h3>
+            <span>— กิจกรรมสวดมนต์เจริญสติ เสริมปัญญา ภาคเรียนที่ ๒ ประจำปีการศึกษา 2568</span>
+            <img src="https://scontent.fnak3-1.fna.fbcdn.net/v/t39.30808-6/623407205_122120307579111455_6805507882358371950_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=127cfc&_nc_ohc=7lnPqv3tqVcQ7kNvwGBv_IA&_nc_oc=AdmveCmyIGMH00aYOq82LXJCXp0o1ndxrMlGj8BQt9DU4pzYfd8_lfW8NW6RfNYQdT9GEJI2a6JrogVItcOr55O-&_nc_zt=23&_nc_ht=scontent.fnak3-1.fna&_nc_gid=aNmVqsoiRc0IMhK12TZp2w&oh=00_AftyCQFm7rZyb5cBMolRV-LtOvf62-FQlnel1LyCorTmSQ&oe=69865876"
+                 alt="โครงการสถานศึกษาวิถีพุทธ" class="portfolio-img">
+        </li>
+    </ul>
+</section>
+
+<!-- ผลงาน ภายนอก -->
+<section id="portfolio">
+    <h2>ผลงาน ภายนอก ♡</h2>
+    <ul class="link-list">
+        <!-- ทำเหมือนกันทุกอันเลยค่ะ เพิ่ม <img> ด้านล่าง span -->
+        <li class="link-item">
+            <h3>การประเมินองค์การมาตรฐานดีเด่น ระดับภาค ปีการศึกษา 2568</h3>
+            <span>— ฝ่ายพัฒนากิจการนักเรียน นักศึกษา นำคณะครู บุคลากรทางการศึกษา และนักเรียน นักศึกษา เข้ารับการประเมินองค์การมาตรฐานดีเด่น องค์การนักวิชาชีพในอนาคตแห่งประเทศไทย (อวท.) ประจำปีการศึกษา 2568 สถานศึกษาขนาดกลาง ระดับภาคตะวันออกเฉียงเหนือ (กลุ่มที่ 1 รอบระดับกลุ่มจังหวัด) ณ วิทยาลัยเทคนิคเขาวง จังหวัดกาฬสินธุ์</span>
+            <img src="https://scontent.fnak3-1.fna.fbcdn.net/v/t39.30808-6/625021528_122120306937111455_7389210712211154428_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=103&ccb=1-7&_nc_sid=127cfc&_nc_ohc=iU4z5VtoH_sQ7kNvwGXGBKa&_nc_oc=Adli4cJhmDHwN8znJtRu9XTt81hbaqdFs9v4RBmEwOTpHcEDqU6ka5GqLmn0l5REONzEMaB6M9SBTYhlfsQJH7DL&_nc_zt=23&_nc_ht=scontent.fnak3-1.fna&_nc_gid=JBLuwbvxoMHKvqKt2Cq60A&oh=00_AftL5mFb9cC9QNLoZS3PKGcrVBgJWngWQxWRuDLx_SVRRA&oe=6986546B"
+                 alt="การประเมินอวท ระดับภาค" class="portfolio-img">
+        </li>
+
+        <!-- อันอื่น ๆ ก็ใส่ <img> เหมือนกันเลยค่าาา -->
+        <!-- ... (ทำตามแพทเทิร์นเดียวกัน) ... -->
+    </ul>
+    <ul class="link-list">
+        <!-- ทำเหมือนกันทุกอันเลยค่ะ เพิ่ม <img> ด้านล่าง span -->
+        <li class="link-item">
+            <h3>การประเมินอวท. ระดับจังหวัด ประจำปีการศึกษา 2568</h3>
+            <span>— เข้ารับการประเมินองค์การมาตรฐานดีเด่น การประเมินสมาชิกดีเด่นโครงการภายใต้การนิเทศ องค์การนักวิชาชีพในอนาคตแห่งประเทศไทย (อวท.) ประจำปีการศึกษา 2568 สถานศึกษาขนาดกลาง ระดับอาชีวศึกษาจังหวัดนครราชสีมา โดยมี นางสาวจิตโสมนัส ชัยวงษ์ ผู้อำนวยการวิทยาลัยอาชีวศึกษานครราชสีมา ประธานกรรมการบริหารองค์การนักวิชาชีพในอนาคตแห่งประเทศไทย จังหวัดนครราชสีมา เป็นประธานในพิธีเปิด ณ อาคารเฉลิมพระเกียรติ วิทยาลัยเทคนิคนครโคราช</span>
+            <img src="c:\Users\Advice\Downloads\581964145_1394207552706098_7779235304628356537_n.jpg"
+                 alt="การประเมินอวท ระดับภาค" class="portfolio-img">
+        </li>
+
+        <!-- อันอื่น ๆ ก็ใส่ <img> เหมือนกันเลยค่าาา -->
+        <!-- ... (ทำตามแพทเทิร์นเดียวกัน) ... -->
+    </ul>
+    <ul class="link-list">
+        <!-- ทำเหมือนกันทุกอันเลยค่ะ เพิ่ม <img> ด้านล่าง span -->
+        <li class="link-item">
+            <h3>การประเมินองค์การมาตรฐานดีเด่นฯ อวท. ระดับภาค 2567</h3>
+            <span>— เข้าร่วมการประเมินองค์การมาตรฐานดีเด่น การประเมินสมาชิกดีเด่นโครงการภายใต้การนิเทศองค์การนักวิชาชีพในอนาคตแห่งประเทศไทย (อวท.) ระดับภาคตะวันออกเฉียงเหนือ สถานศึกษาระดับกลาง (กลุ่มจังหวัด) กลุ่มที่ 1 ประจำปีการศึกษา 2567 โดย ดร.ประสิทธิ์ ทองรัศมี ผู้อำนวยการวิทยาลัยเทคนิคชัยภูมิ เป็นประธานการประเมินฯ ณ ห้องประชุมกังสดาล วิทยาลัยเทคนิคชัยภูมิ
+</span>
+            <img src="C:\Users\Advice\Downloads\ชัยภูมิ.jpg"
+                 alt="การประเมินอวท ระดับภาค" class="portfolio-img">
+        </li>
+
+        <!-- อันอื่น ๆ ก็ใส่ <img> เหมือนกันเลยค่าาา -->
+        <!-- ... (ทำตามแพทเทิร์นเดียวกัน) ... -->
+    </ul>
+</section>
+
+<!-- ผลงานเกียรติบัตร (อันนี้ใช้ path ในเครื่อง → ต้องเปลี่ยนเป็น URL จริงก่อนนะคะ) -->
+<section id="portfolio">
+    <h2>ผลงานเกียรติบัตร ♡</h2>
+    <ul class="link-list">
+        <li class="link-item">
+            <h3>เกียรติบัตร เด็กดีศรีบัวใหญ่ ระดับประกาศนียบัตรวิชาชีพ</h3>
+            <span>— วันเด็กแห่งชาติโดยเทศบาลเมืองบัวใหญ่</span>
+            <!-- เปลี่ยน path เป็น URL จริง เช่น imgur หรือ host อื่น -->
+            <img src="https://scontent.fnak3-1.fna.fbcdn.net/v/t39.30808-6/624845025_122120308029111455_7806872823491613817_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=101&ccb=1-7&_nc_sid=127cfc&_nc_ohc=hOQxS_BgTSMQ7kNvwFt1NuO&_nc_oc=AdnwILkxI-oN6705h3qwWxGNmnDGaQjzHir3_aQcNiYsk5gLvOzaW4R9sVVm4IhQnEmNV_II8j3f5ifEBmsQFTsS&_nc_zt=23&_nc_ht=scontent.fnak3-1.fna&_nc_gid=1aLjVt-lv9zH6WEUx5F9pw&oh=00_AfspsTYyB1UXUIBTTkDghPNN0CGGRLoM_HWqB8Ab90DYQw&oe=69866BB0" 
+                 alt="เกียรติบัตร เด็กดีศรีบัวใหญ่" class="portfolio-img">
+        </li>
+        <!-- อันอื่น ๆ ก็เหมือนกัน -->
+    </ul>
+     <ul class="link-list">
+        <li class="link-item">
+            <h3>โครงการประกาศเชิดชูเกียรติ นักเรียน นักศึกษา ผู้มีคุณลักษณะอันพึงประสงค์</h3>
+            <span>ได้รับคัดเลือก"เป็นผู้มีบุคลิกภาพและคุณลักษณะอันพีงประสงค์ดีเด่น"
+กาคเรียนที่ 1 ประจำปีการศึกษา 2567
+ในโครงการประกาศเชิดชูเกียรติ บุคลากร และนักเรียน นักศึกษา ผู้มีคุณลักษณะอันพึงประสงค์ดีเด่น
+วิทยาลัยเทคนิคบัวใหญ่ ประจำปีการศึกษา 2567
+ขอให้มีความสุข ความเจริญ และประสบความก้าวหน้าสืบไป
+ให้ไว้ ณ วันที่ 4 กันยายน พ.ศ. 2567</span>
+            <!-- เปลี่ยน path เป็น URL จริง เช่น imgur หรือ host อื่น -->
+            <img src="https://scontent.fnak3-1.fna.fbcdn.net/v/t39.30808-6/625395696_122120307729111455_6446340591210715570_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=101&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rl8Odl42CgQQ7kNvwGmCIZt&_nc_oc=AdlM5RWN66JeldPbXzKUpWt2b5teRy1EXb8T6xExuBOZJ88MSRZwjUc7Fjwrmc6k3jkwt6LtrZZH0ywP9YpKAHSn&_nc_zt=23&_nc_ht=scontent.fnak3-1.fna&_nc_gid=TU4M32ehap7uK1HNsGT_4g&oh=00_AftUrHTgF27z6F2v8mfZRCiC_N08wPw7_vjdgBs_KPuQYw&oe=69867701" 
+                 alt="เกียรติบัตร เด็กดีศรีบัวใหญ่" class="portfolio-img">
+        </li>
+        <!-- อันอื่น ๆ ก็เหมือนกัน -->
+    </ul>
+     <ul class="link-list">
+        <li class="link-item">
+            <h3>วิทยาลัยเทคนิคบัวใหญ่
+
+ขอมอบเกียรติบัตรฉบับนี้ให้ไว้เพื่อแสดงว่า</h3>
+            <span>—เป็นผู้ดำเนินการนักจัดรายการวิทยุเสียงตามสาย " BYTC RADIO "
+วิทยาลัยเทคนิคบัวใหญ่ ภาคเรียนที่ 1 ปีการศึกษา 2567
+ขอให้มีความสุขสวัสดิ์ เจริญก้าวหน้า และประสบความสำเร็จในชีวิตสืบไป
+ให้ไว้ ณ วันที่ 2 กันยายน พ.ศ.2567</span>
+            <!-- เปลี่ยน path เป็น URL จริง เช่น imgur หรือ host อื่น -->
+            <img src="https://scontent.fnak3-1.fna.fbcdn.net/v/t39.30808-6/625498820_122120313015111455_1441385531219308975_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=109&ccb=1-7&_nc_sid=127cfc&_nc_ohc=gMI8oqa0uvoQ7kNvwEZlzrK&_nc_oc=AdmM7Q0Rlr3BxKMSNoPDodyUB7kzfW4M_yyp5IaElT0jmj6afK06TBwENhTdC05rEX3Jmr-OPb-MFiZIndJg_7SM&_nc_zt=23&_nc_ht=scontent.fnak3-1.fna&_nc_gid=k9ivFzcR9WbydFeOdPjJ9A&oh=00_AftMda6YziUsmHBWJ80FJeZE-ujlrXi4A1U5M5o_TGisXQ&oe=698665B8" 
+                 alt="เกียรติบัตร เด็กดีศรีบัวใหญ่" class="portfolio-img">
+        </li>
+        <!-- อันอื่น ๆ ก็เหมือนกัน -->
+    </ul>
+     <ul class="link-list">
+        <li class="link-item">
+            <h3>CERTIFICATE OF COMPLETION
+THAI MOOC
+
+Thailand Massive Open Online Course</h3>
+            <span>— ได้ผ่านเกณฑ์หลักสูตรออนไลน์จนได้รับใบประกาศนียบัตรในรายวิชา
+
+สู่การเป็นนักพัฒนาเว็บ: การสร้างหน้าเว็บเบื้องต้นด้วย HTML และ CSS (10 ชั่วโมง)
+โดย จุฬาลงกรณ์มหาวิทยาลัย ให้ไว้ ณ วันที่ 20 มกราคม 2569</span>
+            <!-- เปลี่ยน path เป็น URL จริง เช่น imgur หรือ host อื่น -->
+            <img src="https://scontent.fnak3-1.fna.fbcdn.net/v/t39.30808-6/623817325_122120308857111455_6258957087664210035_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=127cfc&_nc_ohc=XTPnkwGq0pAQ7kNvwHsZEL_&_nc_oc=AdlOrjpNza2ahCy3J3dDYAC_SaIEd7HSZy1wOgZCcpZPLgwSMNz3cUbqLyBbFoF0afcLCPf-vvMDcRyU4UITgRkF&_nc_zt=23&_nc_ht=scontent.fnak3-1.fna&_nc_gid=aexFxRuYztLk9PjZxalkGw&oh=00_AfuEsi32GQ9aE3RPXQdx0Wlbixy1gayRPWREN0jy0kb9Ag&oe=6986710B" 
+                 alt="เกียรติบัตร เด็กดีศรีบัวใหญ่" class="portfolio-img">
+        </li>
+        <!-- อันอื่น ๆ ก็เหมือนกัน -->
+    </ul>
+     <ul class="link-list">
+        <li class="link-item">
+            <h3>CERTIFICATE OF COMPLETION
+THAI MOOC
+
+Thailand Massive Open Online Course</h3>
+            <span>— for the completion and fulfillment of the online course
+
+Creating a Basic Web Page with HTML and CSS (10 Hours)
+
+Awarded by Chulalongkorn University on 20 January 2026</span>
+            <!-- เปลี่ยน path เป็น URL จริง เช่น imgur หรือ host อื่น -->
+            <img src="https://scontent.fnak3-1.fna.fbcdn.net/v/t39.30808-6/624845105_122120307915111455_8175292349552921825_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=127cfc&_nc_ohc=gZLuvvWmPKMQ7kNvwHJI2bB&_nc_oc=AdnPu8bTBPkm_wIjRzkeEZUzlzysTTrdQ5YeeSxf-t-JSBQF9hUG9DtHvaZ1jGKsuldR9XcIsz_ADH5BP33V1EMv&_nc_zt=23&_nc_ht=scontent.fnak3-1.fna&_nc_gid=MHk93vUyNhCq-5q98GcQ7A&oh=00_AfumWFgRl99yfiBeKJAeL9Mq6JzDuLVLQVqrhQd8eaCATg&oe=69867F3F" 
+                 alt="เกียรติบัตร เด็กดีศรีบัวใหญ่" class="portfolio-img">
+        </li>
+        <!-- อันอื่น ๆ ก็เหมือนกัน -->
+    </ul>
+</section>
+
+
+
+    <footer>
+        ♡ ขอบคุณที่แวะมาชมนะคะ ♡
+    </footer>
+
+</body>
+</html>

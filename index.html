@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <img src="https://scontent.fnak3-1.fna.fbcdn.net/v/t39.30808-6/480844708_1337297374261704_8641126277774034667_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeHWxyYp0b7FxN3jbgogp79Qvwz1iTOvWJ2_DPWJM69YnZKlMEH3f01HrT02Ms5b1g6t5JmNH3i62IzngRRBTQZC&_nc_ohc=WmUjBF5k-tIQ7kNvwESS2AG&_nc_oc=Adl5TouLzNenthMdyn5xnpyHoON9nQr14HV_lSB2vFrhLsfN5Gs3Y6L6FAA7I0oxLhlgr0HqLFNZcjhPDXQzXNhe&_nc_zt=23&_nc_ht=scontent.fnak3-1.fna&_nc_gid=egYrE2zkJzN9bHzrMBM09A&oh=00_AftwtkG_BB9eU049t2YteYOQnOpyxPzcF94MUzCUT3Qk5g&oe=69866528"
+     alt="รูปประจำตัว นางสาวณัฐชยา กริดเกล้า" 
+     class="profile-pic">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แนะนำตัว - นางสาวณัฐชยา กริดเกล้า</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Itim&family=Roboto:wght@400;500&display=swap">
+    <style>
+        .profile-container {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* รวม animation น่ารัก ๆ ทั้งหมด */
+
+/* 1. Glow Pulse สำหรับหัวข้อ */
+header h1, section h2 {
+    animation: glowPulse 4s ease-in-out infinite alternate;
+}
+
+@keyframes glowPulse {
+    0% {
+        text-shadow: 0 0 8px #ffb6c1, 0 0 16px #ff9aa2;
+        transform: scale(1);
+    }
+    100% {
+        text-shadow: 0 0 20px #ff6b6b, 0 0 35px #ff9aa2;
+        transform: scale(1.02);
+    }
+}
+
+/* 2. Float Up สำหรับ section */
+section {
+    opacity: 0;
+    transform: translateY(50px);
+    animation: floatUp 1.5s ease-out forwards;
+}
+
+/* เพิ่ม delay ให้แต่ละ section โผล่ทีละอัน */
+#about { animation-delay: 0.4s; }
+#skills { animation-delay: 0.7s; }
+#contact { animation-delay: 1s; }
+
+@keyframes floatUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+header h1 {
+    display: inline-block;
+    animation: bouncy 2.5s infinite ease-in-out;
+}
+
+@keyframes bouncy {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+ส่วนทำให้ฟุ้งหลังข้อความ
+footer {
+    animation: bouncyHeart 3s infinite ease-in-out;
+}
+
+@keyframes bouncyHeart {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-8px) rotate(2deg); }
+}
+.profile-pic {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 8px solid #ffffff;
+    box-shadow: 0 10px 25px rgba(255, 182, 193, 0.5);
+    transition: transform 0.3s ease;
+    display: block;                
+    margin: 0 auto;                 
+}
+
+.profile-pic:hover {
+    transform: scale(1.08);
+}
+
+.profile-pic:hover {
+    transform: scale(1.08);    
+}
+        :root {
+            --bg: #fdfbfb;
+            --soft-pink: #ffebee;
+            --pastel-pink: #ffb6c1;
+            --sweet-coral: #ff9aa2;
+            --lavender: #d7c9e8;
+            --mint: #e0f7fa;
+            --text: #5a5a7a;
+            --text-dark: #4a4a6a;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: "Itim", "Roboto", sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, var(--bg) 0%, #f9f5fd 100%);
+            color: var(--text);
+            line-height: 1.8;
+            min-height: 100vh;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--pastel-pink) 0%, #ffd1dc 100%);
+            color: var(--text-dark);
+            text-align: center;
+            padding: 90px 20px 70px;
+            box-shadow: 0 8px 25px rgba(255, 182, 193, 0.3);
+        }
+
+        header h1 {
+            font-family: "Itim", sans-serif;
+            font-size: 3.2em;
+            margin: 0;
+            color: #6b5b7c;
+        }
+
+        header p {
+            font-size: 1.4em;
+            margin: 15px 0 0;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        section {
+            background-color: var(--card-bg);
+            margin: 40px 0;
+            padding: 35px;
+            border-radius: 24px;
+            box-shadow: 0 8px 30px rgba(255, 182, 193, 0.18);
+            transition: transform 0.3s ease;
+        }
+
+        section:hover {
+            transform: translateY(-8px);
+        }
+
+        section h2 {
+            font-family: "Itim", sans-serif;
+            font-size: 2.4em;
+            color: #8f7a9c;
+            text-align: center;
+            margin-bottom: 25px;
+            position: relative;
+        }
+
+        section h2::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: var(--pastel-pink);
+            margin: 15px auto;
+            border-radius: 2px;
+        }
+
+        section p {
+            font-size: 1.15em;
+            text-align: center;
+            margin: 15px 0;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            font-size: 1.15em;
+        }
+
+        ul li {
+            background: #fff5f8;
+            margin: 12px 0;
+            padding: 16px 20px;
+            border-radius: 16px;
+            border-left: 5px solid var(--pastel-pink);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+        }
+
+        ul li:hover {
+            background: #fff0f5;
+            border-left-color: var(--sweet-coral);
+            transform: translateX(8px);
+        }
+
+        a {
+            color: var(--sweet-coral);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: #ff6b6b;
+            text-decoration: underline wavy #ffb6c1 2px;
+        }
+
+        nav#menu-bar {
+            text-align: center;
+            margin: 50px 0 30px;
+        }
+
+        nav#menu-bar ul {
+            display: inline-flex;
+            gap: 20px;
+            background: rgba(255, 255, 255, 0.7);
+            padding: 12px 30px;
+            border-radius: 50px;
+            box-shadow: 0 6px 20px rgba(255, 182, 193, 0.2);
+        }
+
+        nav#menu-bar a {
+            font-size: 1.8em;
+            color: #5fa4b6;
+            transition: all 0.3s ease;
+        }
+
+        nav#menu-bar a.active,
+        nav#menu-bar a:hover {
+            color: var(--sweet-coral);
+            transform: scale(1.2);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: rgba(255, 245, 247, 0.6);
+            color: #888;
+            font-size: 1em;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                padding: 70px 15px 50px;
+            }
+            header h1 {
+                font-size: 2.6em;
+            }
+            .container {
+                padding: 15px;
+            }
+            section {
+                padding: 25px;
+                margin: 30px 0;
+            }
+            nav#menu-bar ul {
+                padding: 10px 20px;
+                gap: 15px;
+            }
+        }
+        .skills-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.skill-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #fff5f8;
+    padding: 18px 20px;
+    border-radius: 16px;
+    border-left: 6px solid var(--pastel-pink);
+    box-shadow: 0 4px 15px rgba(255, 182, 193, 0.2);
+    transition: all 0.3s ease;
+}
+
+.skill-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(255, 154, 162, 0.3);
+    background: #fff0f5;
+}
+
+.skill-icon {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 14px;
+    border: 3px solid #ffebee;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.skill-text {
+    flex: 1;
+}
+
+.skill-text strong {
+    font-size: 1.3em;
+    color: #ff9aa2;
+}
+
+.skill-text small {
+    color: #8f7a9c;
+    font-size: 1em;
+}
+    </style>
+</head>
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แนะนำตัว - นางสาวณัฐชยา กริดเกล้า</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Itim&family=Roboto:wght@400;500&display=swap">
+    <style>
+        :root {
+            --bg: #fdfbfb;
+            --soft-pink: #ffebee;
+            --pastel-pink: #ffb6c1;
+            --sweet-coral: #ff9aa2;
+            --lavender: #d7c9e8;
+            --text: #5a5a7a;
+            --text-dark: #4a4a6a;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: "Itim", "Roboto", sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, var(--bg) 0%, #f9f5fd 100%);
+            color: var(--text);
+            line-height: 1.8;
+            min-height: 100vh;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--pastel-pink) 0%, #ffd1dc 100%);
+            color: var(--text-dark);
+            text-align: center;
+            padding: 90px 20px 70px;
+            box-shadow: 0 8px 25px rgba(255, 182, 193, 0.3);
+        }
+
+        header h1 {
+            font-family: "Itim", sans-serif;
+            font-size: 3.2em;
+            margin: 0;
+            color: #6b5b7c;
+            display: inline-block;
+            animation: bouncy 2.5s infinite ease-in-out;
+        }
+
+        @keyframes bouncy {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        header h1, section h2 {
+            animation: glowPulse 4s ease-in-out infinite alternate;
+        }
+
+        @keyframes glowPulse {
+            0% { text-shadow: 0 0 8px #ffb6c1, 0 0 16px #ff9aa2; transform: scale(1); }
+            100% { text-shadow: 0 0 20px #ff6b6b, 0 0 35px #ff9aa2; transform: scale(1.02); }
+        }
+
+        section {
+            opacity: 0;
+            transform: translateY(50px);
+            animation: floatUp 1.5s ease-out forwards;
+            background-color: var(--card-bg);
+            margin: 40px auto;
+            padding: 35px;
+            border-radius: 24px;
+            box-shadow: 0 8px 30px rgba(255, 182, 193, 0.18);
+            max-width: 900px;
+            transition: transform 0.3s ease;
+        }
+
+        section:hover { transform: translateY(-8px); }
+
+        #about { animation-delay: 0.4s; }
+        #skills { animation-delay: 0.7s; }
+        #contact { animation-delay: 1s; }
+
+        @keyframes floatUp {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .container { max-width: 900px; margin: 0 auto; padding: 20px; }
+
+        section h2 {
+            font-family: "Itim", sans-serif;
+            font-size: 2.4em;
+            color: #8f7a9c;
+            text-align: center;
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        section h2::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: var(--pastel-pink);
+            margin: 15px auto;
+            border-radius: 2px;
+        }
+
+        /* === ส่วนทักษะใหม่ แบบ grid + รูปใหญ่ === */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .skill-card {
+            background: #fff5f8;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 6px 18px rgba(255, 182, 193, 0.2);
+            transition: all 0.35s ease;
+            text-align: center;
+            border: 2px solid transparent;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-10px) scale(1.04);
+            box-shadow: 0 12px 30px rgba(255, 154, 162, 0.3);
+            border-color: var(--sweet-coral);
+        }
+
+        .skill-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-bottom: 4px solid var(--pastel-pink);
+            transition: transform 0.4s ease;
+        }
+
+        .skill-card:hover img {
+            transform: scale(1.08);
+        }
+
+        .skill-card p {
+            padding: 18px 15px;
+            margin: 0;
+            font-size: 1.25em;
+            color: #6b5b7c;
+            font-weight: 500;
+        }
+
+        /* ส่วนอื่น ๆ เหมือนเดิม */
+        ul { list-style: none; padding: 0; }
+        ul li {
+            background: #fff5f8;
+            margin: 12px 0;
+            padding: 16px 20px;
+            border-radius: 16px;
+            border-left: 5px solid var(--pastel-pink);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+        }
+        ul li:hover {
+            background: #fff0f5;
+            border-left-color: var(--sweet-coral);
+            transform: translateX(8px);
+        }
+
+        a { color: var(--sweet-coral); text-decoration: none; font-weight: 500; }
+        a:hover { color: #ff6b6b; text-decoration: underline wavy #ffb6c1 2px; }
+
+        nav#menu-bar {
+            text-align: center;
+            margin: 50px 0 30px;
+        }
+        nav#menu-bar ul {
+            display: inline-flex;
+            gap: 20px;
+            background: rgba(255, 255, 255, 0.7);
+            padding: 12px 30px;
+            border-radius: 50px;
+            box-shadow: 0 6px 20px rgba(255, 182, 193, 0.2);
+        }
+        nav#menu-bar a {
+            font-size: 1.8em;
+            color: #5fa4b6;
+            transition: all 0.3s ease;
+        }
+        nav#menu-bar a.active, nav#menu-bar a:hover {
+            color: var(--sweet-coral);
+            transform: scale(1.2);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: rgba(255, 245, 247, 0.6);
+            color: #888;
+            font-size: 1em;
+            margin-top: 50px;
+            animation: bouncyHeart 3s infinite ease-in-out;
+        }
+
+        @keyframes bouncyHeart {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-8px) rotate(2deg); }
+        }
+
+        @media (max-width: 768px) {
+            header { padding: 70px 15px 50px; }
+            header h1 { font-size: 2.6em; }
+            section { padding: 25px; margin: 30px 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ยินดีต้อนรับสู่หน้าแนะนำตัว ♡</h1>
+        <p>ชื่อ นางสาวณัฐชยา กริดเกล้า - นักศึกษา สาขาวิชาคอมพิวเตอร์ธุรกิจ</p>
+    </header>
+
+    <div class="container">
+
+        <section id="about">
+            <h2>เกี่ยวกับฉัน</h2>
+            <p>สวัสดีค่ะ! ฉันชื่อ นางสาวณัฐชยา กริดเกล้า อายุ 18 ปี</p>
+            <p>กำลังศึกษาอยู่ที่ วิทยาลัยเทคนิคบัวใหญ่ สาขาคอมพิวเตอร์ธุรกิจ</p>
+            <p>ฉันมีความสนใจในการเรียนสาขาคอมพิวเตอร์ เพราะต้องการเสริมในสิ่งที่ตัวเองถนัดค่ะ</p>
+            <p>เป้าหมาย เอาทักษะวิชาชีพที่ได้มา เพื่อเอามาเสริมทักษะที่ตัวเองสนใจ</p>
+            <p>และเคยมีการฝึกประสบการณ์ในการทำงาน Advice BuaYai</p>
+        </section>
+
+        <section id="skills">
+            <h2>ทักษะความถนัด ♡</h2>
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <img src="https://scontent.fnak3-1.fna.fbcdn.net/v/t39.30808-6/624540335_122120306319111455_3546047001761736827_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4FZh0Hd79cMQ7kNvwHXnJn9&_nc_oc=Adl72ZwSRxMgpwdjkUaUtteImc8ofKvpF6UjEzUnVYgXX92uzHlzQKv2iDsRB6xGf2AjLD4ZLQ2diClDa_qxvMAk&_nc_zt=23&_nc_ht=scontent.fnak3-1.fna&_nc_gid=hJUTut2EpVCtl-zkUyTLXg&oh=00_AfsIi-OO_ZFyaUYcsxnLFQq9JTzjl5Tizin7B7KuWkyDcw&oe=69866926" alt="ออกแบบโปสเตอร์">
+                    <p>การออกแบบโปสเตอร์ นิตยสาร สื่อสิ่งพิมพ์!</p>
+                </div>
+
+                <div class="skill-card">
+                    <img src="https://scontent.fnak3-1.fna.fbcdn.net/v/t39.30808-6/624074777_122120306013111455_2354864605459210117_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=127cfc&_nc_ohc=e65rfy_944kQ7kNvwFVq7q_&_nc_oc=AdlxCipqikL7xSZ_GiXsQqIRO_-ajEkOLFaymNFKM9-bN8gW-2xazLTE--S2yEjBI3ubyB2FjVqZHLgoxw2zQa0x&_nc_zt=23&_nc_ht=scontent.fnak3-1.fna&_nc_gid=TxSQy53BF1RBfGV7l8qQkw&oh=00_AfuAzCoE2q_RRTVAwUoF1WVW8y0DNEGpaXvKu3KH82lA3Q&oe=69864B3B" alt="พัฒนาเว็บไซต์">
+                    <p>การออกแบบและพัฒนาเว็บไซต์</p>
+                </div>
+
+                <div class="skill-card">
+                    <img src="https://scontent.fnak3-1.fna.fbcdn.net/v/t39.30808-6/627302995_122120306133111455_1296115881346454694_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=127cfc&_nc_ohc=U7NOzhb4pQgQ7kNvwEgTcXi&_nc_oc=Adk6vM1moqJjyrq9KzH60vzwmN5TGYJT97lKacMhOki2U7H58VsU_iH-7RsZa2Ibal0nF0FGsWrrc9QRist6c7hJ&_nc_zt=23&_nc_ht=scontent.fnak3-1.fna&_nc_gid=9-jpEJ-rBqk3iMS2Hze1_A&oh=00_AfvUAlxTdKt956x2D9PYhkmRbXdMEdV0xvcqQMHO_DDqMA&oe=69866B69" alt="วาดรูป อนิเมชั่น">
+                    <p>การวาดรูป ทำอนิเมชั่น ออกแบบตัวละคร</p>
+                </div>
+
+                <div class="skill-card">
+                    <img src="https://scontent.fnak3-1.fna.fbcdn.net/v/t39.30808-6/624737120_122120306193111455_2681864267412298587_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=100&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Go8chXXynDMQ7kNvwGROXfd&_nc_oc=AdmZCz0n9D9fv7BGP8N5tUbSE8aVUzJJ9V8QwPcsDW9rRnkdNFRl8mFZZEED2Jxek_X6ONBc1oDB7Az_fY5WNMwz&_nc_zt=23&_nc_ht=scontent.fnak3-1.fna&_nc_gid=cdaMnXhkOTaujsg8n7-vtA&oh=00_AfuJVN4XXDfrsuIXdgqrENZS8QXLYzZlRHpb4BMXSdRp8Q&oe=69865D11" alt="กล้าคิดกล้าทำ">
+                    <p>ชอบการออกแบบสตอรี่บอร์ด</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>ช่องทางการติดต่อ</h2>
+            <ul>
+                <li>LINE: <a href="https://line.me/ti/p/wnSUBsLfW5" target="_blank">Nachaya bua</a></li>
+                <li>Facebook: <a href="https://www.facebook.com/nachaya.bua?" target="_blank">Nachaya bua</a></li>
+                <li>เบอร์โทร: 095-417-8786</li>
+            </ul>
+        </section>
+
+    </div>
+
+   <nav id="menu-bar">
+        <ul>
+            <li><a href="index.html" class="menu-btn active">« หน้าหลัก</a></li>
+            <li><a href="ผลงาน.html" class="menu-btn ">ผลงาน »</a></li>
+        </ul>
+    </nav>
+
+    <footer>
+        ♡ ขอบคุณที่แวะมาชมนะคะ ♡
+    </footer>
+
+</body>
+</html>
